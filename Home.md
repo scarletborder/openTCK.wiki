@@ -5,7 +5,7 @@ Welcome to the openTCK wiki!
 # 部分技能的结算顺序
 1. 一般来说，程序中技能的结算顺序是Defense > Attack > Command，这是在不考虑Command技能中自带的防御的，因此如果可能，可以将自带防御的Command技能拆分成Defense和其效果。
 2. 在Attack中，所有技能可视为同时Cast，这是因为同时结算不影响伤害的结算。
-3. 常用的Command技能的结算顺序：Shalou, Benfan, (Xiafan), Wuxie, Shandian, BCF**, BC*, CF*, BF*, Baoli, Chu, Fen, 03, 02, Xiadu, ZZRO**, Xbei, Hudun, Siming, 01, Guochai**, Zisha, Fantan, Jidian, Jiu, Tao, XDang, Lingdang, Jidang, DuX, Chuisi, Yi, Hongxi,。	其逻辑是，优先实例化影响全局的技能，再实例化满足条件锁定血量的技能，再实例化其他技能。*为自带一级防御的技能（防御）**为自带二级防御的技能（防御+高防）
+3. 常用的Command技能的结算顺序：Shalou, Benfan, (Xiafan), Wuxie, Shandian, BCF**, BC*, CF*, BF*, Baoli, Chu, Fen, 03, 02, Xiadu, ZZRO**, Xbei, Hudun, Siming, 01, Guochai**, Zisha, Fantan, Jiu, Tao, Jidian, XDang, Lingdang, Jidang, DuX, Chuisi, Yi, Hongxi,。	其逻辑是，优先实例化影响全局的技能，再实例化满足条件锁定血量的技能，再实例化其他技能。*为自带一级防御的技能（防御）**为自带二级防御的技能（防御+高防）
 4. 优先级最高的Command技能：Tong。
 
 # 部分特殊技能的说明
