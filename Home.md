@@ -9,7 +9,7 @@ Welcome to the openTCK wiki!
 4. 优先级最高的Command技能：Tong。
 
 # 部分特殊技能的说明
-1. XBei：X倍，若其目标使用以下技能，可以生效：所有Attack技能，桃，护盾，积点。
+1. XBei：X倍，若其目标使用以下技能，可以生效：所有Attack技能，桃，护盾，积点，自杀。
 2. Hongxi：虹吸，若场上有两个虹吸，则虹吸均无效。关于虹吸的实现可能需要为每一个Round创建一个血量变动的列表，其在计算的时候直接死亡 > 回复至初始血量 > 一般血量变动。
 3. Fantan：反弹，若其目标使用以下技能，可以生效：所有Attack技能，桃。
 4. Tong：若Tong的Target使用的是对Caster的技能，则Caster的技能目标也为Caster。
